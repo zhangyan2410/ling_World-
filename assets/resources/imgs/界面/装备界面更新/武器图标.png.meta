@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "3657c9df-b513-4e28-bfeb-fc9800e76375",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 58,
+  "height": 49,
+  "platformSettings": {},
+  "subMetas": {
+    "武器图标": {
+      "ver": "1.0.6",
+      "uuid": "3d26c5ce-1aef-4691-b0df-d45bfb7d3748",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "3657c9df-b513-4e28-bfeb-fc9800e76375",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": -0.5,
+      "trimX": 6,
+      "trimY": 2,
+      "width": 47,
+      "height": 46,
+      "rawWidth": 58,
+      "rawHeight": 49,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

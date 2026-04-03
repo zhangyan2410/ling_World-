@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "251b53a6-9238-4ef7-8516-efac87885f35",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 25,
+  "height": 25,
+  "platformSettings": {},
+  "subMetas": {
+    "战斗血条框": {
+      "ver": "1.0.6",
+      "uuid": "e0d8d23e-aa1e-4b0c-84bf-74d775bbbfeb",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "251b53a6-9238-4ef7-8516-efac87885f35",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 2,
+      "width": 25,
+      "height": 21,
+      "rawWidth": 25,
+      "rawHeight": 25,
+      "borderTop": 9,
+      "borderBottom": 9,
+      "borderLeft": 10,
+      "borderRight": 10,
+      "subMetas": {}
+    }
+  }
+}

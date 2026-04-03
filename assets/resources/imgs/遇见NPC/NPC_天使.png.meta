@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "688f8d22-78d3-4e72-8c6b-b33af367a41f",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 384,
+  "height": 567,
+  "platformSettings": {},
+  "subMetas": {
+    "NPC_天使": {
+      "ver": "1.0.6",
+      "uuid": "f182104b-a93e-4057-9b55-5f1ebdd8f4c2",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "688f8d22-78d3-4e72-8c6b-b33af367a41f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 4.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 384,
+      "height": 558,
+      "rawWidth": 384,
+      "rawHeight": 567,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

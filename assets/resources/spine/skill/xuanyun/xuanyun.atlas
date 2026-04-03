@@ -1,0 +1,13 @@
+
+xuanyun.png
+size: 164,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xuanyun2
+  rotate: false
+  xy: 2, 2
+  size: 159, 144
+  orig: 161, 146
+  offset: 1, 1
+  index: -1

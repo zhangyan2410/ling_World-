@@ -1,0 +1,118 @@
+
+skill4.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bdlan01
+  rotate: true
+  xy: 154, 170
+  size: 15, 22
+  orig: 30, 60
+  offset: 7, 0
+  index: -1
+bdlan02
+  rotate: true
+  xy: 138, 187
+  size: 25, 42
+  orig: 30, 60
+  offset: 2, 2
+  index: -1
+bdlan03
+  rotate: true
+  xy: 138, 214
+  size: 28, 46
+  orig: 30, 60
+  offset: 1, 7
+  index: -1
+bdlan04
+  rotate: true
+  xy: 104, 244
+  size: 29, 42
+  orig: 30, 60
+  offset: 1, 14
+  index: -1
+bdlan05
+  rotate: true
+  xy: 148, 244
+  size: 29, 37
+  orig: 30, 60
+  offset: 1, 21
+  index: -1
+bdlan06
+  rotate: true
+  xy: 104, 213
+  size: 29, 32
+  orig: 30, 60
+  offset: 1, 27
+  index: -1
+bdlan07
+  rotate: true
+  xy: 104, 183
+  size: 28, 25
+  orig: 30, 60
+  offset: 1, 35
+  index: -1
+bdlan08
+  rotate: true
+  xy: 104, 155
+  size: 26, 20
+  orig: 30, 60
+  offset: 2, 39
+  index: -1
+bing
+  rotate: true
+  xy: 154, 154
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+dd
+  rotate: false
+  xy: 131, 164
+  size: 21, 21
+  orig: 25, 25
+  offset: 2, 2
+  index: -1
+guangdian
+  rotate: false
+  xy: 104, 140
+  size: 13, 13
+  orig: 15, 15
+  offset: 1, 1
+  index: -1
+quan22
+  rotate: false
+  xy: 2, 80
+  size: 100, 91
+  orig: 100, 100
+  offset: 0, 9
+  index: -1
+quan33
+  rotate: true
+  xy: 2, 2
+  size: 76, 81
+  orig: 100, 100
+  offset: 15, 9
+  index: -1
+shitou3 (2)
+  rotate: true
+  xy: 85, 3
+  size: 75, 88
+  orig: 100, 100
+  offset: 19, 10
+  index: -1
+tuoweig (5)
+  rotate: true
+  xy: 126, 112
+  size: 50, 11
+  orig: 50, 11
+  offset: 0, 0
+  index: -1
+tx_baoz3
+  rotate: false
+  xy: 2, 173
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

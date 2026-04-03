@@ -1,0 +1,118 @@
+
+jinghua.png
+size: 2000,464
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+02
+  rotate: false
+  xy: 1470, 223
+  size: 184, 239
+  orig: 253, 253
+  offset: 28, 10
+  index: -1
+03
+  rotate: false
+  xy: 1214, 207
+  size: 254, 255
+  orig: 257, 257
+  offset: 2, 1
+  index: -1
+04
+  rotate: false
+  xy: 1656, 241
+  size: 196, 221
+  orig: 253, 253
+  offset: 30, 0
+  index: -1
+06
+  rotate: false
+  xy: 1474, 26
+  size: 162, 195
+  orig: 253, 253
+  offset: 45, 10
+  index: -1
+12
+  rotate: false
+  xy: 1214, 2
+  size: 203, 203
+  orig: 253, 253
+  offset: 15, 10
+  index: -1
+13
+  rotate: false
+  xy: 820, 66
+  size: 392, 396
+  orig: 507, 507
+  offset: 72, 57
+  index: -1
+14
+  rotate: false
+  xy: 2, 9
+  size: 427, 453
+  orig: 507, 507
+  offset: 49, 30
+  index: -1
+15
+  rotate: false
+  xy: 431, 36
+  size: 387, 426
+  orig: 507, 507
+  offset: 34, 42
+  index: -1
+24
+  rotate: true
+  xy: 1419, 3
+  size: 202, 53
+  orig: 507, 507
+  offset: 154, 227
+  index: -1
+25
+  rotate: false
+  xy: 1638, 31
+  size: 184, 60
+  orig: 507, 507
+  offset: 161, 225
+  index: -1
+26
+  rotate: false
+  xy: 431, 9
+  size: 256, 25
+  orig: 507, 507
+  offset: 125, 241
+  index: -1
+27
+  rotate: false
+  xy: 1656, 183
+  size: 226, 56
+  orig: 507, 507
+  offset: 139, 226
+  index: -1
+28
+  rotate: false
+  xy: 820, 6
+  size: 275, 58
+  orig: 507, 507
+  offset: 115, 229
+  index: -1
+29
+  rotate: false
+  xy: 1638, 93
+  size: 241, 88
+  orig: 507, 507
+  offset: 132, 211
+  index: -1
+30
+  rotate: true
+  xy: 1854, 278
+  size: 184, 142
+  orig: 507, 507
+  offset: 161, 182
+  index: -1
+31
+  rotate: true
+  xy: 1884, 125
+  size: 151, 87
+  orig: 507, 507
+  offset: 178, 211
+  index: -1

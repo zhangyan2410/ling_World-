@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "435fe8da-0a42-4b47-bdbe-af147cb9701d",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 58,
+  "height": 49,
+  "platformSettings": {},
+  "subMetas": {
+    "戒指图标": {
+      "ver": "1.0.6",
+      "uuid": "336f4361-eb3c-41ae-8745-b240db977225",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "435fe8da-0a42-4b47-bdbe-af147cb9701d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0.5,
+      "trimX": 5,
+      "trimY": 1,
+      "width": 47,
+      "height": 46,
+      "rawWidth": 58,
+      "rawHeight": 49,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

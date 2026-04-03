@@ -1,0 +1,216 @@
+
+skeleton.png
+size: 1353,400
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BossExplosion3
+  rotate: false
+  xy: 766, 92
+  size: 120, 118
+  orig: 120, 120
+  offset: 0, 1
+  index: -1
+smoke_h_1
+  rotate: false
+  xy: 1205, 165
+  size: 138, 59
+  orig: 154, 77
+  offset: 14, 2
+  index: -1
+smoke_h_2
+  rotate: false
+  xy: 506, 8
+  size: 144, 41
+  orig: 154, 77
+  offset: 8, 3
+  index: -1
+smoke_h_3
+  rotate: false
+  xy: 1205, 226
+  size: 146, 56
+  orig: 154, 77
+  offset: 7, 3
+  index: -1
+smoke_h_4
+  rotate: false
+  xy: 1059, 156
+  size: 133, 57
+  orig: 154, 77
+  offset: 21, 3
+  index: -1
+weapon1
+  rotate: false
+  xy: 583, 212
+  size: 328, 59
+  orig: 328, 59
+  offset: 0, 0
+  index: -1
+weapon2
+  rotate: true
+  xy: 946, 93
+  size: 119, 101
+  orig: 119, 101
+  offset: 0, 0
+  index: -1
+weapon3
+  rotate: false
+  xy: 1005, 7
+  size: 99, 84
+  orig: 99, 84
+  offset: 0, 0
+  index: -1
+weapon4
+  rotate: false
+  xy: 2, 2
+  size: 194, 21
+  orig: 194, 21
+  offset: 0, 0
+  index: -1
+主角_上半身
+  rotate: false
+  xy: 506, 51
+  size: 140, 154
+  orig: 141, 159
+  offset: 1, 0
+  index: -1
+主角_刘海_01
+  rotate: false
+  xy: 1181, 13
+  size: 74, 96
+  orig: 76, 97
+  offset: 1, 1
+  index: -1
+主角_刘海_02
+  rotate: true
+  xy: 904, 2
+  size: 89, 99
+  orig: 92, 101
+  offset: 1, 1
+  index: -1
+主角_刘海_03
+  rotate: false
+  xy: 648, 75
+  size: 116, 135
+  orig: 116, 135
+  offset: 0, 0
+  index: -1
+主角_右手_01
+  rotate: true
+  xy: 768, 4
+  size: 86, 134
+  orig: 86, 134
+  offset: 0, 0
+  index: -1
+主角_右手_02
+  rotate: true
+  xy: 2, 25
+  size: 92, 152
+  orig: 92, 152
+  offset: 0, 0
+  index: -1
+主角_右脚
+  rotate: true
+  xy: 1106, 13
+  size: 81, 73
+  orig: 81, 74
+  offset: 0, 0
+  index: -1
+主角_后发_01
+  rotate: true
+  xy: 288, 207
+  size: 191, 293
+  orig: 191, 293
+  offset: 0, 0
+  index: -1
+主角_后发_02
+  rotate: true
+  xy: 583, 273
+  size: 125, 306
+  orig: 125, 307
+  offset: 0, 1
+  index: -1
+主角_后发_03
+  rotate: true
+  xy: 891, 284
+  size: 114, 285
+  orig: 121, 289
+  offset: 7, 4
+  index: -1
+主角_大腿_右
+  rotate: true
+  xy: 1059, 215
+  size: 67, 144
+  orig: 67, 144
+  offset: 0, 0
+  index: -1
+主角_大腿_左
+  rotate: true
+  xy: 913, 214
+  size: 68, 144
+  orig: 71, 144
+  offset: 3, 0
+  index: -1
+主角_头部
+  rotate: false
+  xy: 2, 119
+  size: 284, 279
+  orig: 284, 279
+  offset: 0, 0
+  index: -1
+主角_小腿_右
+  rotate: true
+  xy: 652, 15
+  size: 58, 114
+  orig: 58, 116
+  offset: 0, 0
+  index: -1
+主角_小腿_左
+  rotate: true
+  xy: 1049, 96
+  size: 58, 129
+  orig: 66, 129
+  offset: 8, 0
+  index: -1
+主角_左手_01
+  rotate: true
+  xy: 156, 35
+  size: 82, 127
+  orig: 82, 127
+  offset: 0, 0
+  index: -1
+主角_左手_02
+  rotate: true
+  xy: 1178, 284
+  size: 114, 172
+  orig: 114, 172
+  offset: 0, 0
+  index: -1
+主角_左脚
+  rotate: true
+  xy: 1257, 29
+  size: 80, 72
+  orig: 80, 72
+  offset: 0, 0
+  index: -1
+主角_睁眼
+  rotate: false
+  xy: 1194, 111
+  size: 104, 52
+  orig: 104, 53
+  offset: 0, 0
+  index: -1
+主角_裙子
+  rotate: false
+  xy: 288, 15
+  size: 216, 190
+  orig: 216, 192
+  offset: 0, 0
+  index: -1
+主角_闭眼
+  rotate: true
+  xy: 888, 98
+  size: 112, 56
+  orig: 112, 56
+  offset: 0, 0
+  index: -1

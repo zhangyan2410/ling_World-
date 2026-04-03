@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "0970d323-a06c-4d9e-9289-259ed821549e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1080,
+  "height": 2160,
+  "platformSettings": {},
+  "subMetas": {
+    "遇见NPC示意图": {
+      "ver": "1.0.6",
+      "uuid": "a634a0eb-145b-4fec-ac48-f4185a8d2bca",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "0970d323-a06c-4d9e-9289-259ed821549e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 1080,
+      "height": 2160,
+      "rawWidth": 1080,
+      "rawHeight": 2160,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

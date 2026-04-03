@@ -1,0 +1,76 @@
+
+dageng.png
+size: 228,396
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+eff_elec
+  rotate: true
+  xy: 2, 161
+  size: 54, 158
+  orig: 56, 159
+  offset: 1, 1
+  index: -1
+eff_elec2
+  rotate: true
+  xy: 2, 217
+  size: 98, 160
+  orig: 100, 161
+  offset: 1, 1
+  index: -1
+eff_elec3
+  rotate: true
+  xy: 2, 317
+  size: 76, 161
+  orig: 77, 162
+  offset: 0, 1
+  index: -1
+eff_pubCir01
+  rotate: false
+  xy: 136, 42
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+eff_pubLight
+  rotate: false
+  xy: 125, 2
+  size: 38, 38
+  orig: 42, 42
+  offset: 2, 2
+  index: -1
+elec_after_01
+  rotate: true
+  xy: 2, 3
+  size: 50, 121
+  orig: 51, 122
+  offset: 1, 1
+  index: -1
+elec_after_02
+  rotate: false
+  xy: 165, 260
+  size: 60, 133
+  orig: 60, 133
+  offset: 0, 0
+  index: -1
+elec_after_03
+  rotate: true
+  xy: 2, 55
+  size: 57, 132
+  orig: 57, 132
+  offset: 0, 0
+  index: -1
+elec_up
+  rotate: true
+  xy: 164, 108
+  size: 150, 57
+  orig: 151, 58
+  offset: 1, 0
+  index: -1
+elec_up2
+  rotate: false
+  xy: 2, 114
+  size: 147, 45
+  orig: 148, 46
+  offset: 1, 0
+  index: -1

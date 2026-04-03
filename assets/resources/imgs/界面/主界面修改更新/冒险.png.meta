@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "bfca8f68-3f58-463c-8476-08697a66d57f",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 140,
+  "height": 129,
+  "platformSettings": {},
+  "subMetas": {
+    "冒险": {
+      "ver": "1.0.6",
+      "uuid": "e324fb55-63b2-45d5-b2b5-e6e9e9963161",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "bfca8f68-3f58-463c-8476-08697a66d57f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 138,
+      "height": 125,
+      "rawWidth": 140,
+      "rawHeight": 129,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

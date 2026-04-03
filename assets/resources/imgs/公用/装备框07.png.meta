@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "fc070e2e-b08a-453a-906e-849d6822ac05",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 199,
+  "height": 183,
+  "platformSettings": {},
+  "subMetas": {
+    "装备框07": {
+      "ver": "1.0.6",
+      "uuid": "92c83e17-4304-472b-b65e-a6d0ca220b65",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "fc070e2e-b08a-453a-906e-849d6822ac05",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 199,
+      "height": 183,
+      "rawWidth": 199,
+      "rawHeight": 183,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

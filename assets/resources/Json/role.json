@@ -1,0 +1,16 @@
+[
+    {"role_id":9999,"role_name":"小画家","role_type":9,"role_skills":"","hp":400,"atk":100,"def":25,"crit":5,"st_type":"[1]","st_def":"[0.5]","role_mod":"spine/bingnv/hero_anna_1"},
+    {"role_id":1001,"role_name":"小树精","role_type":1,"role_skills":"[100002,200002]","hp":300,"atk":70,"def":50,"crit":5,"st_type":"[1]","st_def":"[0.3]","role_mod":"spine/tree_output/skeleton"},
+    {"role_id":1002,"role_name":"枯叶蝶","role_type":1,"role_skills":"[100002,200002]","hp":120,"atk":75,"def":25,"crit":5,"st_type":"[1]","st_def":"[0.3]","role_mod":"spine/flower_output/skeleton"},
+    {"role_id":1003,"role_name":"老树根","role_type":2,"role_skills":"[100002,200002]","hp":400,"atk":100,"def":50,"crit":10,"st_type":"[1]","st_def":"[0.4]","role_mod":"spine/room_output/skeleton"},
+    {"role_id":1004,"role_name":"鼠大王","role_type":3,"role_skills":"[100002,200002]","hp":700,"atk":120,"def":75,"crit":15,"st_type":"[1]","st_def":"[0.5]","role_mod":"spine/room_output/skeleton"},
+    {"role_id":1005,"role_name":"小树精","role_type":1,"role_skills":"[100002,200002]","hp":1000,"atk":150,"def":100,"crit":5,"st_type":"[1]","st_def":"[0.3]","role_mod":"spine/tree_output/skeleton"},
+    {"role_id":1006,"role_name":"枯叶蝶","role_type":1,"role_skills":"[100002,200002]","hp":1400,"atk":200,"def":125,"crit":5,"st_type":"[1]","st_def":"[0.3]","role_mod":"spine/flower_output/skeleton"},
+    {"role_id":1007,"role_name":"枯叶蝶","role_type":1,"role_skills":"[100002,200002]","hp":600,"atk":100,"def":50,"crit":5,"st_type":"[1]","st_def":"[0.3]","role_mod":"spine/flower_output/skeleton"},
+    {"role_id":4001,"role_name":"时装店老板","role_type":4,"role_skills":0,"hp":0,"atk":0,"def":0,"crit":0,"st_type":"","st_def":"","role_mod":"/npc/2"},
+    {"role_id":5001,"role_name":"女巫","role_type":5,"role_skills":0,"hp":0,"atk":0,"def":0,"crit":0,"st_type":"","st_def":"","role_mod":"/npc/8"},
+    {"role_id":6001,"role_name":"花仙子","role_type":6,"role_skills":0,"hp":0,"atk":0,"def":0,"crit":0,"st_type":"","st_def":"","role_mod":"/npc/8"},
+    {"role_id":7001,"role_name":"boss宝箱","role_type":7,"role_skills":0,"hp":0,"atk":0,"def":0,"crit":0,"st_type":"","st_def":"","role_mod":"/遇见NPC/宝箱01"},
+    {"role_id":8001,"role_name":"咖啡厅","role_type":8,"role_skills":0,"hp":0,"atk":0,"def":0,"crit":0,"st_type":"","st_def":"","role_mod":"/npc/2"}
+    
+    ]

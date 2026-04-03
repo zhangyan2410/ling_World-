@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "41baced2-4862-4b9a-b4f8-73f01d3a1f12",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 830,
+  "height": 796,
+  "platformSettings": {},
+  "subMetas": {
+    "胜利图标": {
+      "ver": "1.0.6",
+      "uuid": "35ebcb41-db5d-4010-8c99-18b9600d526a",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "41baced2-4862-4b9a-b4f8-73f01d3a1f12",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 830,
+      "height": 796,
+      "rawWidth": 830,
+      "rawHeight": 796,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

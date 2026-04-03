@@ -1,0 +1,202 @@
+
+202011_xiaolang.png
+size: 424,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beijitou
+  rotate: false
+  xy: 201, 148
+  size: 107, 122
+  orig: 113, 122
+  offset: 6, 0
+  index: -1
+daijitou
+  rotate: false
+  xy: 310, 163
+  size: 107, 107
+  orig: 113, 109
+  offset: 6, 2
+  index: -1
+daijizuiba
+  rotate: true
+  xy: 233, 20
+  size: 55, 45
+  orig: 55, 45
+  offset: 0, 0
+  index: -1
+daijizuiba1
+  rotate: true
+  xy: 262, 91
+  size: 55, 45
+  orig: 55, 45
+  offset: 0, 0
+  index: -1
+datui1
+  rotate: false
+  xy: 46, 5
+  size: 28, 46
+  orig: 30, 47
+  offset: 1, 1
+  index: -1
+datui2
+  rotate: false
+  xy: 344, 123
+  size: 30, 38
+  orig: 30, 38
+  offset: 0, 0
+  index: -1
+datui3
+  rotate: true
+  xy: 280, 2
+  size: 31, 50
+  orig: 31, 50
+  offset: 0, 0
+  index: -1
+erduo1
+  rotate: true
+  xy: 233, 3
+  size: 15, 28
+  orig: 15, 28
+  offset: 0, 0
+  index: -1
+erduo2
+  rotate: false
+  xy: 2, 2
+  size: 42, 49
+  orig: 42, 49
+  offset: 0, 0
+  index: -1
+fennu
+  rotate: false
+  xy: 344, 97
+  size: 30, 24
+  orig: 30, 24
+  offset: 0, 0
+  index: -1
+mao-shang
+  rotate: false
+  xy: 376, 97
+  size: 43, 33
+  orig: 43, 33
+  offset: 0, 0
+  index: -1
+mao-xia
+  rotate: true
+  xy: 136, 6
+  size: 58, 39
+  orig: 58, 39
+  offset: 0, 0
+  index: -1
+mao-zhong
+  rotate: false
+  xy: 177, 11
+  size: 54, 64
+  orig: 54, 64
+  offset: 0, 0
+  index: -1
+mao2
+  rotate: false
+  xy: 389, 43
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 160, 77
+  size: 100, 69
+  orig: 100, 69
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 91, 148
+  size: 108, 122
+  orig: 113, 122
+  offset: 5, 0
+  index: -1
+touying
+  rotate: false
+  xy: 376, 132
+  size: 45, 29
+  orig: 49, 31
+  offset: 2, 1
+  index: -1
+tui1
+  rotate: true
+  xy: 312, 40
+  size: 51, 39
+  orig: 51, 39
+  offset: 0, 0
+  index: -1
+tui4
+  rotate: false
+  xy: 353, 40
+  size: 34, 34
+  orig: 34, 35
+  offset: 0, 0
+  index: -1
+tx_dilie
+  rotate: true
+  xy: 2, 53
+  size: 217, 47
+  orig: 222, 47
+  offset: 3, 0
+  index: -1
+tx_ggq2
+  rotate: true
+  xy: 51, 61
+  size: 209, 38
+  orig: 224, 42
+  offset: 3, 1
+  index: -1
+weiba
+  rotate: false
+  xy: 91, 66
+  size: 67, 80
+  orig: 67, 81
+  offset: 0, 1
+  index: -1
+xiaotui2
+  rotate: true
+  xy: 76, 4
+  size: 55, 58
+  orig: 55, 58
+  offset: 0, 0
+  index: -1
+xiaotui3
+  rotate: true
+  xy: 376, 7
+  size: 31, 41
+  orig: 31, 41
+  offset: 0, 0
+  index: -1
+zhuazi1
+  rotate: true
+  xy: 280, 35
+  size: 54, 30
+  orig: 54, 30
+  offset: 0, 0
+  index: -1
+zhuazi2
+  rotate: true
+  xy: 309, 93
+  size: 53, 33
+  orig: 53, 33
+  offset: 0, 0
+  index: -1
+zhuazi3
+  rotate: false
+  xy: 376, 76
+  size: 42, 19
+  orig: 42, 19
+  offset: 0, 0
+  index: -1
+zhuazi4
+  rotate: false
+  xy: 332, 4
+  size: 42, 34
+  orig: 42, 34
+  offset: 0, 0
+  index: -1

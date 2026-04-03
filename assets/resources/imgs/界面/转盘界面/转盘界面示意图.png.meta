@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "298c4827-0bef-4bf7-b20c-6c02100a2f65",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1080,
+  "height": 2160,
+  "platformSettings": {},
+  "subMetas": {
+    "转盘界面示意图": {
+      "ver": "1.0.6",
+      "uuid": "7ad5416f-3d9d-44f3-9f6a-9d3c2c23bc25",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "298c4827-0bef-4bf7-b20c-6c02100a2f65",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 1080,
+      "height": 2160,
+      "rawWidth": 1080,
+      "rawHeight": 2160,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,144 @@
+
+skeleton.png
+size: 2046,1643
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+left1
+  rotate: false
+  xy: 1431, 907
+  size: 613, 348
+  orig: 613, 348
+  offset: 0, 0
+  index: -1
+left2
+  rotate: false
+  xy: 2, 1145
+  size: 434, 309
+  orig: 434, 309
+  offset: 0, 0
+  index: -1
+left_montain
+  rotate: false
+  xy: 2, 137
+  size: 814, 595
+  orig: 814, 706
+  offset: 0, 0
+  index: -1
+mud1
+  rotate: false
+  xy: 1175, 1549
+  size: 488, 92
+  orig: 488, 92
+  offset: 0, 0
+  index: -1
+mud2
+  rotate: false
+  xy: 2, 1456
+  size: 443, 101
+  orig: 455, 101
+  offset: 0, 0
+  index: -1
+mud3
+  rotate: false
+  xy: 2, 734
+  size: 834, 388
+  orig: 834, 388
+  offset: 0, 0
+  index: -1
+right1
+  rotate: false
+  xy: 1088, 1102
+  size: 341, 334
+  orig: 341, 334
+  offset: 0, 0
+  index: -1
+right2
+  rotate: false
+  xy: 1529, 1257
+  size: 414, 246
+  orig: 414, 262
+  offset: 0, 0
+  index: -1
+right3
+  rotate: false
+  xy: 438, 1124
+  size: 648, 312
+  orig: 648, 312
+  offset: 0, 0
+  index: -1
+层_20
+  rotate: false
+  xy: 818, 2
+  size: 1080, 456
+  orig: 1080, 456
+  offset: 0, 0
+  index: -1
+层_21
+  rotate: false
+  xy: 1665, 1505
+  size: 235, 136
+  orig: 235, 136
+  offset: 0, 0
+  index: -1
+层_29
+  rotate: false
+  xy: 447, 1438
+  size: 1080, 109
+  orig: 1080, 109
+  offset: 0, 0
+  index: -1
+层_32
+  rotate: false
+  xy: 2, 1559
+  size: 1080, 82
+  orig: 1080, 83
+  offset: 0, 0
+  index: -1
+层_33
+  rotate: false
+  xy: 1084, 1553
+  size: 89, 88
+  orig: 91, 88
+  offset: 1, 0
+  index: -1
+角色
+  rotate: false
+  xy: 838, 460
+  size: 566, 640
+  orig: 566, 640
+  offset: 0, 0
+  index: -1
+
+skeleton2.png
+size: 1790,1084
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+right_montain
+  rotate: false
+  xy: 2, 441
+  size: 660, 641
+  orig: 660, 643
+  offset: 0, 0
+  index: -1
+场景
+  rotate: true
+  xy: 664, 2
+  size: 1080, 1124
+  orig: 1080, 1184
+  offset: 0, 60
+  index: -1
+
+skeleton3.png
+size: 1084,1505
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+层_24
+  rotate: false
+  xy: 2, 2
+  size: 1080, 1501
+  orig: 1080, 1501
+  offset: 0, 0
+  index: -1

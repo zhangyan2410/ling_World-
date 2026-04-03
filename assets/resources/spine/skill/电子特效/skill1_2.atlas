@@ -1,0 +1,20 @@
+
+skill1_2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lighr4
+  rotate: false
+  xy: 2, 2
+  size: 206, 199
+  orig: 222, 214
+  offset: 7, 8
+  index: -1
+light5
+  rotate: false
+  xy: 2, 203
+  size: 230, 231
+  orig: 232, 232
+  offset: 2, 0
+  index: -1

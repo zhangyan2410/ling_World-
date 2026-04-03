@@ -1,0 +1,10 @@
+[
+    {"bullet_id":900001,"bullet_level":1,"move_type":2,"dmg_type":1,"atk_count":5,"damage":0.5,"dmg_range":20,"atk_num":2,"special_buff":"","buff_rate":"","atk_time":0.1,"sound_path":"caihongbaobao","sffx_path":"FX/Skill/effect_hbdz_sf","mzfx_path":"FX/Skill/effect_hbdz_mz","":"画笔大招淋雨"},
+    {"bullet_id":900002,"bullet_level":1,"move_type":1,"dmg_type":1,"atk_count":1,"damage":1.5,"dmg_range":50,"atk_num":2,"special_buff":"[800102]","buff_rate":"[1]","atk_time":"","sound_path":"caihongbaobao","sffx_path":"FX/Skill/effect_bz_sf","mzfx_path":"FX/Skill/effect_bz_mz","":"爆竹"},
+    {"bullet_id":900201,"bullet_level":1,"move_type":1,"dmg_type":1,"atk_count":1,"damage":0.2,"dmg_range":20,"atk_num":1,"special_buff":"[800201]","buff_rate":"[0.15]","atk_time":"","sound_path":"dongzhu","sffx_path":"FX/Skill/effect_bc_sf","mzfx_path":"FX/Skill/effect_bc_mz","":"冰刺"},
+    {"bullet_id":900202,"bullet_level":2,"move_type":1,"dmg_type":1,"atk_count":1,"damage":0.2,"dmg_range":20,"atk_num":1,"special_buff":"[800201,800106]","buff_rate":"[0.15,0.05]","atk_time":"","sound_path":"dongzhu","sffx_path":"FX/Skill/effect_bc_sf","mzfx_path":"FX/Skill/effect_bc_mz","":"秒杀冰刺"},
+    {"bullet_id":900401,"bullet_level":1,"move_type":1,"dmg_type":1,"atk_count":1,"damage":0.4,"dmg_range":10,"atk_num":1,"special_buff":"","buff_rate":"","atk_time":"","sound_path":"guangbo","sffx_path":"FX/Skill/effect_sd_sf","mzfx_path":"FX/Skill/effect_sd_mz","":"闪电"},
+    {"bullet_id":900402,"bullet_level":2,"move_type":1,"dmg_type":1,"atk_count":2,"damage":0.3,"dmg_range":10,"atk_num":1,"special_buff":"","buff_rate":"","atk_time":"","sound_path":"pilipala","sffx_path":"FX/Skill/effect_sd2_sf","mzfx_path":"FX/Skill/effect_sd2_mz","":"多重闪电"},
+    {"bullet_id":900301,"bullet_level":1,"move_type":1,"dmg_type":1,"atk_count":1,"damage":0.5,"dmg_range":20,"atk_num":1,"special_buff":"","buff_rate":"","atk_time":"","sound_path":"yeren","sffx_path":"FX/Skill/effect_fd_sf","mzfx_path":"FX/Skill/effect_fd_mz","":"飞刀"}
+    
+    ]

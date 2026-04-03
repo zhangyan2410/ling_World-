@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "2b473910-381d-40ac-9d97-3c9f7ea2a6e5",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 144,
+  "height": 145,
+  "platformSettings": {},
+  "subMetas": {
+    "已学技能图标01": {
+      "ver": "1.0.6",
+      "uuid": "eec86d51-47ca-4f69-b97e-443aa0ea0255",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "2b473910-381d-40ac-9d97-3c9f7ea2a6e5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 4,
+      "width": 141,
+      "height": 137,
+      "rawWidth": 144,
+      "rawHeight": 145,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,13 @@
+
+chazhuangshandian.png
+size: 48,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+elec_line
+  rotate: false
+  xy: 2, 2
+  size: 43, 208
+  orig: 43, 214
+  offset: 0, 6
+  index: -1
